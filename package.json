@@ -1,0 +1,37 @@
+{
+  "name": "smsinbox",
+  "version": "0.1.0",
+  "description": "Tiny client for the SMSINBOX short-term SMS verification API",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "type": "module",
+  "packageManager": "aube@2.13.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsdown src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "smoke": "aube run build && node --env-file=.env scripts/smoke.ts",
+    "rent": "aube run build && node --env-file=.env scripts/rent.ts"
+  },
+  "dependencies": {
+    "ky": "^1.14.3"
+  },
+  "devDependencies": {
+    "tsdown": "^0.23.11",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}
