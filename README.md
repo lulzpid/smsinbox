@@ -1,3 +1,5 @@
+<img src="assets/hero.jpg" alt="A phone displaying a six-digit verification code" width="100%">
+
 # smsinbox
 
 SMS Verification for the masses ™️
