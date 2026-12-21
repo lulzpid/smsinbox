@@ -1,0 +1,21 @@
+[tools]
+aube = "latest"
+node = "22"
+
+[env]
+_.file = ".env"
+
+[tasks.typecheck]
+run = "aubr typecheck"
+
+[tasks.test]
+run = "aubr test"
+
+[tasks.build]
+run = "aubr build"
+
+[tasks.smoke]
+run = "aubr smoke"
+
+[tasks.rent]
+run = "aubr rent"
