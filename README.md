@@ -8,6 +8,8 @@ Tiny TypeScript client for the [SMSINBOX client API](./docs/api.md) — buy a
 short-term number, get the code, move on. Built on `ky` (fetch), so it runs on
 Node 18+, Bun, Deno and workers without native deps.
 
+Inspired by [sms-number-verifier](https://github.com/transitive-bullshit/sms-number-verifier).
+
 ```ts
 import { SmsInboxClient } from "smsinbox";
 
